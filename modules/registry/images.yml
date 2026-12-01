@@ -55,6 +55,7 @@ images:
       - "v2.13.2"
       - "v2.14.0"
       - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/harbor-core
 
@@ -74,6 +75,7 @@ images:
       - "v2.13.2"
       - "v2.14.0"
       - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/harbor-jobservice
 
@@ -120,6 +122,8 @@ images:
       - "v2.11.2"
       - "v2.13.2"
       - "v2.14.0"
+      - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/harbor-portal
 
@@ -139,6 +143,7 @@ images:
       - "v2.13.2"
       - "v2.14.0"
       - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/registry-photon
 
@@ -158,6 +163,7 @@ images:
       - "v2.13.2"
       - "v2.14.0"
       - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/harbor-registryctl
 
@@ -180,6 +186,13 @@ images:
     destinations:
       - registry.sighup.io/fury/goharbor/redis-photon
 
+  - name: Harbor valkey container image [Fury Kubernetes Registry]
+    source: docker.io/goharbor/valkey-photon
+    tag:
+      - "v2.15.5"
+    destinations:
+    - registry.sighup.io/fury/goharbor/valkey-photon
+
   - name: Harbor Database [Fury Kubernetes Registry]
     source: docker.io/goharbor/harbor-db
     tag:
@@ -196,6 +209,7 @@ images:
       - "v2.13.2"
       - "v2.14.0"
       - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/harbor-db
 
@@ -214,6 +228,7 @@ images:
       - "v2.13.2"
       - "v2.14.0"
       - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/trivy-adapter-photon
 
@@ -226,6 +241,7 @@ images:
       - "v2.13.2"
       - "v2.14.0"
       - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/harbor-exporter
 
@@ -240,5 +256,6 @@ images:
       - "v2.13.2"
       - "v2.14.0"
       - "v2.14.2"
+      - "v2.15.5"
     destinations:
       - registry.sighup.io/fury/goharbor/trivy-adapter-photon-offline
